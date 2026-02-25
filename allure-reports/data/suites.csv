@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","30053","valid login","chromium","2026-02-22","passed","2026-02-22","Data driven test  > login id is 1","login.spec.js","",""
+"","30922","valid login","chromium","2026-02-22","broken","2026-02-22","Data driven test  > login id is 3","login.spec.js","",""
+"","30276","valid login","chromium","2026-02-22","broken","2026-02-22","Data driven test  > login id is 2","login.spec.js","",""
